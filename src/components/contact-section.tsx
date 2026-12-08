@@ -139,7 +139,7 @@ export function ContactSection() {
                 />
                 <div className={cn(imageHoverOverlayClass, "rounded-tl-[10px]")}>
                   <Image
-                    src="/images/resource/contact.jpg"
+                    src="/images/resource/contact-v2.jpg"
                     alt=""
                     width={862}
                     height={631}

@@ -89,7 +89,7 @@ export function WhyChooseUs({
                   className={cn("m-0 mb-5 w-full rounded-[10px] lg:w-[280px]", imageHoverOverlayClass)}
                 >
                   <Image
-                    src="/images/resource/benefit-1.jpg"
+                    src="/images/resource/benefit-1-v2.jpg"
                     alt=""
                     width={280}
                     height={277}
@@ -103,7 +103,7 @@ export function WhyChooseUs({
                   className={cn("m-0 w-full rounded-[10px] lg:w-[280px]", imageHoverOverlayClass)}
                 >
                   <Image
-                    src="/images/resource/benefit-2.jpg"
+                    src="/images/resource/benefit-2-v2.jpg"
                     alt=""
                     width={280}
                     height={277}
@@ -120,7 +120,7 @@ export function WhyChooseUs({
                   )}
                 >
                   <Image
-                    src="/images/resource/benefit-3.jpg"
+                    src="/images/resource/benefit-3-v2.jpg"
                     alt=""
                     width={280}
                     height={423}

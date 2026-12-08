@@ -23,7 +23,7 @@ interface Slide {
  */
 const SLIDES: Slide[] = [
   {
-    image: "/images/main-slider/slide-1.jpg",
+    image: "/images/main-slider/slide-1-v2.jpg",
     kicker: "Audyxa",
     keyword: "Transformer",
     lines: ["vos processus en", "économies réelles"],
@@ -31,7 +31,7 @@ const SLIDES: Slide[] = [
       "Audyxa aide les entreprises à réduire les pertes de temps, clarifier leurs priorités digitales et déployer des solutions utiles.",
   },
   {
-    image: "/images/main-slider/slide-2.jpg",
+    image: "/images/main-slider/slide-2-v2.jpg",
     kicker: "Audyxa",
     keyword: "Innover",
     lines: ["avec les bons outils,", "pas avec plus de complexité"],
@@ -39,7 +39,7 @@ const SLIDES: Slide[] = [
       "Nous combinons conseil, automatisation, IA et développement pour moderniser votre activité sans créer de nouvelles lourdeurs.",
   },
   {
-    image: "/images/main-slider/slide-3.jpg",
+    image: "/images/main-slider/slide-3-v2.jpg",
     kicker: "Audyxa",
     keyword: "Exceller",
     lines: ["dans l'exécution", "et le pilotage digital"],
@@ -94,7 +94,9 @@ export function MainSlider() {
               className="rev-slidebg object-cover"
               sizes="100vw"
             />
-            <div className="absolute inset-0 bg-black/35" />
+            {/* Photos claires : voile plus sombre à gauche (zone du texte) et en haut (menu). */}
+            <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-black/10" />
+            <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black/50 to-transparent" />
           </div>
         ))}
 

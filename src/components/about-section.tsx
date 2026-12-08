@@ -40,7 +40,7 @@ export function AboutSection({
   ],
   ctaHref = "/about",
   ctaLabel = "Découvrir notre approche",
-  imageSrc = "/images/resource/about-1.jpg",
+  imageSrc = "/images/resource/about-1-v2.jpg",
   logoMode = false,
 }: AboutSectionProps) {
   return (

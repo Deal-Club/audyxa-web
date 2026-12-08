@@ -33,7 +33,7 @@ export function PageTitle({ title, breadcrumbs, currentPath }: PageTitleProps) {
   return (
     <section
       className="page-title relative bg-cover bg-center pt-[120px] pb-[60px] min-h-[160px] [@media(min-width:769px)]:pt-[140px]"
-      style={{ backgroundImage: "url(/page-title-bg.png)" }}
+      style={{ backgroundImage: "url(/page-title-bg-v2.jpg)" }}
     >
       {breadcrumbJsonLd ? (
         <script
