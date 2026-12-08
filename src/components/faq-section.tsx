@@ -97,7 +97,7 @@ export function FaqSection({
   items = FAQ_ITEMS,
   subTitle = "Questions fréquentes",
   title = "Ce que les entreprises nous demandent le plus",
-  imageSrc = "/images/resource/faq.jpg",
+  imageSrc = "/images/resource/faq-v2.jpg",
   layout = "with-image",
 }: FaqSectionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);

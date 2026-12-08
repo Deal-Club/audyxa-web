@@ -95,7 +95,7 @@ export function FeaturesSection() {
               <div className="relative ml-auto max-w-[860px]">
                 <figure className={cn("mb-0 rounded-tl-[18px] rounded-bl-[18px] border border-[#e2e2e2] p-2", imageHoverOverlayClass)}>
                   <Image
-                    src="/images/resource/method.jpg"
+                    src="/images/resource/method-v2.jpg"
                     alt=""
                     width={1032}
                     height={669}
