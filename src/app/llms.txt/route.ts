@@ -6,6 +6,7 @@ import { GEO_COUNTRIES } from "@/lib/geo-content";
 import { HISTOIRES } from "@/lib/histoires-content";
 import { SERVICES_DETAIL } from "@/lib/services-content";
 import { getPublishedMethodChapters } from "@/lib/methode-content";
+import { SL_PAGES, slHref } from "@/lib/serveur-local";
 
 export const dynamic = "force-static";
 
@@ -50,6 +51,11 @@ export function GET() {
     "## Zones d'intervention",
     line("Toutes les zones", "/pays"),
     ...GEO_COUNTRIES.map((c) => line(c.name, `/pays/${c.slug}`)),
+    "",
+    "## Serveur local (installation de serveurs d'entreprise sur site)",
+    ...SL_PAGES.filter((p) => p.kind !== "article").map((p) => line(p.title, slHref(p.path), p.answer.split(". ")[0])),
+    line("Articles serveur local", "/serveur-local/articles"),
+    ...SL_PAGES.filter((p) => p.kind === "article").map((p) => line(p.title, slHref(p.path))),
     "",
     "## Histoires de transformation (études de cas externes et sourcées)",
     line("Toutes les histoires", "/histoires"),

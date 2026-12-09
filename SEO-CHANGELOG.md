@@ -277,3 +277,17 @@ Non traité dans ce lot : les 160 citations des pages villes (90 sources uniques
 - Constante `SOCIAL_PROFILES` dans `src/lib/site-config.ts` (réutilisable pour le pied de page).
 - Contrôle : 11 des 14 adresses répondent 200 ; LinkedIn (999) et Stack Overflow (403) refusent les robots, ce qui est attendu. Les URLs sont celles données par le propriétaire.
 - Vérifié dans le HTML : 14 profils dans le schema sur l'accueil, un service et une page pays.
+
+## Lot « Serveur local » (branche feat/serveur-local, 2026-12-09)
+
+Requête principale : « installation de serveur local en entreprise au Bénin ». Section autonome `/serveur-local` (25 URL) générée depuis `src/lib/serveur-local/` :
+
+- Page principale, 4 pages secteurs (cabinet comptable, notaire, école, distribution), page Afrique francophone.
+- 4 pages villes (Cotonou, Abomey-Calavi, Porto-Novo, Parakou), 8 pages pays (Togo, Sénégal, Côte d'Ivoire, Burkina Faso, Niger, Mali, Cameroun, Gabon).
+- 6 articles et une page de liste des articles.
+- Menu « Serveur local » avec sous-menu, colonne de footer, sitemap, llms.txt.
+- JSON-LD : Service ou Article, FAQPage, BreadcrumbList. Pas d'AggregateRating ni de Review. Pas de LocalBusiness (adresse non confirmée).
+- Faits produits et juridiques relevés sur les sites officiels le 2026-12-09 ; sources secondaires (presse, DLA Piper) signalées comme telles sur les pages Burkina Faso, Niger et Cameroun.
+- Images : 22 photos Wikimedia Commons, crédits et licences dans `public/images/CREDITS.md` et sous chaque image.
+
+À confirmer par Audyxa avant mise en ligne : numéro WhatsApp, adresse postale, réalisations, politique de déplacement, prix et délais, fourniture du matériel, contrats de maintenance.

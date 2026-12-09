@@ -8,6 +8,7 @@ import { GEO_COUNTRIES, getFlagshipCity } from "@/lib/geo-content";
 import { GUIDES } from "@/lib/guide-content";
 import { getVilleContent } from "@/app/pays/[pays]/[ville]/villes-content";
 import { HISTOIRES } from "@/lib/histoires-content";
+import { SL_PAGES, slHref } from "@/lib/serveur-local";
 
 /**
  * Sitemap des pages réelles Audyxa (hors pages de démo du thème non liées
@@ -63,8 +64,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return SERVICES_DETAIL.map((s) => `/services/${s.slug}/${country.slug}/${flagship.slug}`);
   });
 
+  const serveurLocalEntries: MetadataRoute.Sitemap = [
+    ...SL_PAGES.map((p) => ({ url: `${SITE_URL}${slHref(p.path)}`, lastModified: new Date(p.updated) })),
+    { url: `${SITE_URL}/serveur-local/articles`, lastModified: new Date("2026-12-09") },
+  ];
+
   return [
     ...toSitemapEntries([""], HOME_DATE),
+    ...serveurLocalEntries,
     ...toSitemapEntries(["/faq"], FAQ_DATE),
     ...toSitemapEntries(methodeRoutes, METHODE_DATE),
     ...toSitemapEntries(

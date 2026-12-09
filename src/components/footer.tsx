@@ -77,7 +77,7 @@ export function Footer() {
       </div>
 
       <div className="widgets-section py-[60px]">
-        <div className="auto-container grid grid-cols-1 gap-x-8 gap-y-[50px] sm:grid-cols-2 xl:grid-cols-[1.1fr_1fr_1fr_1fr_1fr]">
+        <div className="auto-container grid grid-cols-1 gap-x-8 gap-y-[50px] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[1.1fr_1fr_1fr_1fr_1fr_1fr]">
           <div className="footer-column">
             <div className="footer-widget about-widget">
               <div className="logo mb-[25px]">
@@ -155,6 +155,29 @@ export function Footer() {
                   { label: "Zones d'intervention", href: "/pays" },
                 ].map((item) => (
                   <li key={item.label}>
+                    <Link href={item.href} className="text-[#8f8f8f] hover:text-theme-2">
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div className="footer-column">
+            <div className="footer-widget links-widget">
+              <h3 className="widget-title mb-[15px] text-[20px] leading-[1.4em] font-semibold text-white">Serveur local</h3>
+              <ul className="user-links space-y-[10px] text-[15px] text-[#8f8f8f]">
+                {[
+                  { label: "Installation au Bénin", href: "/serveur-local" },
+                  { label: "Cotonou", href: "/serveur-local/benin/cotonou" },
+                  { label: "Abomey-Calavi", href: "/serveur-local/benin/abomey-calavi" },
+                  { label: "Porto-Novo", href: "/serveur-local/benin/porto-novo" },
+                  { label: "Parakou", href: "/serveur-local/benin/parakou" },
+                  { label: "Afrique francophone", href: "/serveur-local/afrique-francophone" },
+                  { label: "Articles", href: "/serveur-local/articles" },
+                ].map((item) => (
+                  <li key={item.href}>
                     <Link href={item.href} className="text-[#8f8f8f] hover:text-theme-2">
                       {item.label}
                     </Link>
