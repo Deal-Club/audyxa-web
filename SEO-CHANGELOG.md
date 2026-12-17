@@ -291,3 +291,10 @@ Requête principale : « installation de serveur local en entreprise au Bénin �
 - Images : 22 photos Wikimedia Commons, crédits et licences dans `public/images/CREDITS.md` et sous chaque image.
 
 À confirmer par Audyxa avant mise en ligne : numéro WhatsApp, adresse postale, réalisations, politique de déplacement, prix et délais, fourniture du matériel, contrats de maintenance.
+
+## Lot GLPI (2026-12-17)
+
+- Nouvelle section `/glpi` : 27 pages (pilier, 11 solutions, 6 secteurs, 4 villes du Bénin, 5 pays en intervention à distance ou sur mission), construites sur le gabarit de `/serveur-local` (`SLSection`).
+- Faits sur GLPI vérifiés sur glpi-project.org, help.glpi-project.org, la documentation d'installation et GitHub (consultés le 2026-12-17), sources listées en bas de chaque page.
+- Mention « Partenaire GLPI Network Registered au Bénin » derrière `PARTENAIRE_SIGNE` (faux par défaut), uniquement sur la page pilier et les pages villes du Bénin.
+- Menu, pied de page, sitemap et llms.txt mis à jour. Images : Wikimedia Commons (Unsplash et Pexels refusent le téléchargement automatisé), crédits dans `public/images/CREDITS.md`.

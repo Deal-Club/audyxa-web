@@ -7,6 +7,7 @@ import { HISTOIRES } from "@/lib/histoires-content";
 import { SERVICES_DETAIL } from "@/lib/services-content";
 import { getPublishedMethodChapters } from "@/lib/methode-content";
 import { SL_PAGES, slHref } from "@/lib/serveur-local";
+import { GLPI_PAGES, glpiHref } from "@/lib/glpi";
 
 export const dynamic = "force-static";
 
@@ -56,6 +57,9 @@ export function GET() {
     ...SL_PAGES.filter((p) => p.kind !== "article").map((p) => line(p.title, slHref(p.path), p.answer.split(". ")[0])),
     line("Articles serveur local", "/serveur-local/articles"),
     ...SL_PAGES.filter((p) => p.kind === "article").map((p) => line(p.title, slHref(p.path))),
+    "",
+    "## GLPI (intégration, hébergement, migration, formation et support)",
+    ...GLPI_PAGES.map((p) => line(p.title, glpiHref(p.path), p.answer.split(". ")[0])),
     "",
     "## Histoires de transformation (études de cas externes et sourcées)",
     line("Toutes les histoires", "/histoires"),

@@ -57,7 +57,7 @@ export interface SLSource {
   consultedOn: string;
 }
 
-export type SLKind = "hub" | "secteur" | "afrique" | "ville" | "pays" | "article";
+export type SLKind = "hub" | "solution" | "secteur" | "afrique" | "ville" | "pays" | "article";
 
 export interface SLPage {
   /** Chemin sous /serveur-local, sans slash initial ("" pour la page principale). */

@@ -26,6 +26,20 @@ export const NAVIGATION: NavItem[] = [
       { label: "Articles", href: "/serveur-local/articles" },
     ],
   },
+  {
+    label: "GLPI",
+    href: "/glpi",
+    children: [
+      { label: "Intégrateur GLPI au Bénin", href: "/glpi" },
+      { label: "Helpdesk et tickets", href: "/glpi/helpdesk" },
+      { label: "Inventaire automatique", href: "/glpi/inventaire" },
+      { label: "Installation sur serveur local", href: "/glpi/installation-serveur-local" },
+      { label: "GLPI Network Cloud", href: "/glpi/glpi-network-cloud" },
+      { label: "Migration vers GLPI 11", href: "/glpi/migration-glpi11" },
+      { label: "Formation", href: "/glpi/formation" },
+      { label: "Support", href: "/glpi/support" },
+    ],
+  },
   { label: "Histoires", href: "/histoires" },
   { label: "Contact", href: "/contact" },
 ];

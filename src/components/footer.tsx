@@ -77,7 +77,7 @@ export function Footer() {
       </div>
 
       <div className="widgets-section py-[60px]">
-        <div className="auto-container grid grid-cols-1 gap-x-8 gap-y-[50px] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[1.1fr_1fr_1fr_1fr_1fr_1fr]">
+        <div className="auto-container grid grid-cols-1 gap-x-8 gap-y-[50px] sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[1.1fr_1fr_1fr_1fr_1fr_1fr_1fr]">
           <div className="footer-column">
             <div className="footer-widget about-widget">
               <div className="logo mb-[25px]">
@@ -155,6 +155,29 @@ export function Footer() {
                   { label: "Zones d'intervention", href: "/pays" },
                 ].map((item) => (
                   <li key={item.label}>
+                    <Link href={item.href} className="text-[#8f8f8f] hover:text-theme-2">
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div className="footer-column">
+            <div className="footer-widget links-widget">
+              <h3 className="widget-title mb-[15px] text-[20px] leading-[1.4em] font-semibold text-white">GLPI</h3>
+              <ul className="user-links space-y-[10px] text-[15px] text-[#8f8f8f]">
+                {[
+                  { label: "Intégrateur GLPI", href: "/glpi" },
+                  { label: "Helpdesk et tickets", href: "/glpi/helpdesk" },
+                  { label: "Inventaire", href: "/glpi/inventaire" },
+                  { label: "Migration GLPI 11", href: "/glpi/migration-glpi11" },
+                  { label: "Cotonou", href: "/glpi/cotonou" },
+                  { label: "Formation", href: "/glpi/formation" },
+                  { label: "Support", href: "/glpi/support" },
+                ].map((item) => (
+                  <li key={item.href}>
                     <Link href={item.href} className="text-[#8f8f8f] hover:text-theme-2">
                       {item.label}
                     </Link>
